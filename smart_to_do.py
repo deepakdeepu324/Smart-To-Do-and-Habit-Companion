@@ -123,8 +123,9 @@ def main():
         elif choice == "8":
             reset_habits()
         elif choice == "9":
-            print("Goodbye! Stay productive 🌟")
+            print("Goodbye!")
             break
         else:
             print("Invalid choice. Try again.")
 main()
+
